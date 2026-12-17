@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="パティルアニシュ、ソフトウェアエンジニア、首都圏">
+  <rect width="1200" height="270" rx="20" fill="#edf1ee"/>
+
+  <!-- soft sun + map-like contours -->
+  <circle cx="1010" cy="118" r="96" fill="#95612f" fill-opacity="0.09"/>
+  <g fill="none" stroke="#252b27" stroke-opacity="0.09" stroke-width="1.6" stroke-linecap="round">
+    <path d="M742 264 C 778 214, 838 232, 870 196 C 902 160, 884 116, 930 92 C 972 70, 1016 86, 1062 58 C 1094 38, 1124 30, 1162 36"/>
+    <path d="M786 270 C 822 230, 874 250, 902 216 C 932 180, 914 142, 958 122 C 998 104, 1034 114, 1078 88 C 1108 70, 1130 62, 1168 68"/>
+    <path d="M844 272 C 876 244, 912 258, 936 232 C 962 204, 950 174, 990 158 C 1022 146, 1052 152, 1090 128 C 1112 114, 1132 108, 1168 114"/>
+    <path d="M704 236 C 744 190, 800 204, 834 170 C 864 140, 852 102, 900 74 C 940 50, 980 56, 1020 30 C 1044 16, 1070 10, 1100 12"/>
+    <path d="M908 272 C 932 250, 962 264, 982 242 C 1004 220, 994 196, 1028 184 C 1056 174, 1080 178, 1112 158 C 1132 146, 1150 144, 1178 148"/>
+  </g>
+
+  <!-- dotted route -->
+  <path d="M842 188 C 910 152, 974 176, 1036 118" fill="none" stroke="#95612f" stroke-width="2.4" stroke-dasharray="1 9" stroke-linecap="round"/>
+  <circle cx="842" cy="188" r="5" fill="#95612f"/>
+  <circle cx="1036" cy="118" r="7" fill="#edf1ee" stroke="#95612f" stroke-width="2.4"/>
+  <circle cx="1036" cy="118" r="2.6" fill="#95612f"/>
+
+  <!-- type -->
+  <text x="64" y="86" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', -apple-system, sans-serif" font-size="15" font-weight="600" letter-spacing="2.2" fill="#95612f">ソフトウェアエンジニア · 首都圏</text>
+  <text x="62" y="160" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', -apple-system, sans-serif" font-size="62" font-weight="700" letter-spacing="0.5" fill="#252b27">パティルアニシュ</text>
+  <text x="64" y="206" font-family="'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', -apple-system, sans-serif" font-size="18" fill="#252b27" fill-opacity="0.68">Web アプリケーションエンジニア · AWS Serverless · English / 日本語</text>
+  <text x="1136" y="240" text-anchor="end" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" letter-spacing="2" fill="#252b27" fill-opacity="0.45">35.6762° N · 139.6503° E</text>
+</svg>
